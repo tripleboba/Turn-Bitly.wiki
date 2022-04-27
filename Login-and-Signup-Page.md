@@ -10,6 +10,7 @@
 a form which contains:
 * input fields for email and password
 * submit button: makes a `POST /login` request
+<br>
 `POST /login` route
 * if email and password params match an existing user:
   * sets a cookie
@@ -22,6 +23,7 @@ a form which contains:
 a form which contains:
 * input fields for email and password
 * register button: makes a `POST /register` request
+<br>
 `POST /register` route
 * if email or password are empty: returns a relevant error message
 * if email already exists: returns a relevant error message
