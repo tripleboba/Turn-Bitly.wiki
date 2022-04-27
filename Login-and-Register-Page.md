@@ -1,4 +1,4 @@
-#### `GET /` route
+## `GET /` route
 * user is logged in? -> redirect to `/urls`
 * else redirect to `/login`
 
