@@ -1,4 +1,5 @@
-## `GET /` route
+## Home page
+`GET /` route <br>
 * user is logged in? -> redirect to `/urls`
 * else redirect to `/login`
 
