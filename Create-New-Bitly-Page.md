@@ -1,7 +1,4 @@
-## `GET /urls/new` route
-
-purpose: shortening long URL input
-
+`GET /urls/new`
 * text input field for the original (long) URL and handling valid inputs that
     * start with:
       - [x] https://
