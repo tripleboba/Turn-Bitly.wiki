@@ -1,7 +1,7 @@
 `GET /urls` <br>
 * user isn't logged in: prompt to login with `/login` redirect
 * user is logged in:
-   * header with option to [create a new bitly](https://github.com/tripleboba/Turn-Bitly/wiki/Create-New-Bitly-Page)
+   * header with option redirects to `GET /urls/new` to [create a new bitly](https://github.com/tripleboba/Turn-Bitly/wiki/Create-New-Bitly-Page)
    * edit button
    * delete button
    * Stretch Activities:
