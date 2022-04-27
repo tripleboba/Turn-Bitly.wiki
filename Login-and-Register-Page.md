@@ -18,9 +18,9 @@ a form which contains:
 
 ## User Signup
 #### `GET /register` route
-    a form which contains:
-    * input fields for email and password
-    * register button: makes a `POST /register` request
+a form which contains:
+* input fields for email and password
+* register button: makes a `POST /register` request
 #### `POST /register` route
 * if email or password are empty: returns a relevant error message
 * if email already exists: returns a relevant error message
