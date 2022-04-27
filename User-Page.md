@@ -10,11 +10,9 @@
      - [ ] unique visitors counter
 
 ### Edit Button
-makes `POST /urls/:id` <br>
+makes `GET /urls/:id` to redirect to [edit/update bitly page](https://github.com/tripleboba/Turn-Bitly/wiki/Edit-Bitly-Page) <br>
 if user is logged in and 
-* **owns** the URL for the given ID:
-  * updates the URL
-  * redirects to `/urls`
+* **owns** the URL for the given ID -> redirects to `/urls`
 * **does not own** the URL for the given ID -> returns a relevant error message
 
 ### Delete Button
