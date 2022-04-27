@@ -1,4 +1,4 @@
-`GET /urls` route
+## `GET /urls` route
 * user isn't logged in: prompt to login with `/login` redirect
 * user is logged in:
    * a link to "Create New URL": `GET /urls/new` request
