@@ -13,9 +13,7 @@
 
 ### Update Button
 if user is logged in and
-* **owns** the bitly:
-  * updates the URL: `POST /urls/:id` request
-  * redirects to `/urls`
-* **does not own** the bitly -> returns a relevant error message
+* **owns** the bitly: updates the URL: `POST /urls/:id` request
+* **does not own** the bitly: returns a relevant error message
 
 <img src="https://github.com/tripleboba/Turn-Bitly/blob/fa9605ead8c0603b121c9e7eb01371e648bf9263/display/editPage.png" width="50%" alt="edit bitly page">
