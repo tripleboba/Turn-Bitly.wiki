@@ -19,7 +19,7 @@ if user is logged in and
 makes `POST /urls/:id/delete` <br>
 if user is logged in and 
 * **owns** the URL for the given ID:
-  * deletes the URL
+  * deletes the URL: `POST /urls/:id/delete`
   * redirects to `/urls`
 * **does not own** the URL for the given ID -> returns a relevant error message
 
