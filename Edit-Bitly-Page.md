@@ -3,7 +3,7 @@
 * bitly **does not exist** -> return a relevant error message
 * bitly **exist** and user is logged in and
   * **owns** the bitly:
-    * returns the corresponding long URL and bitly that redirects to corresponding website of the long url: `GET /u/:id` route
+    * returns the corresponding long URL and bitly that redirects to corresponding website of the long URL: `GET /u/:id` route
     * Stretch Activities:
        - [ ] bitly created date
        - [ ] visited counter
