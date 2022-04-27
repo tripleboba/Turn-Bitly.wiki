@@ -1,5 +1,5 @@
 ## Turn Bitly Wiki
-[Home](https://github.com/tripleboba/Turn-Bitly/wiki)
+[Wiki Home](https://github.com/tripleboba/Turn-Bitly/wiki)
 
 ## Behaviour Requirements
 
