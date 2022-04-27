@@ -1,4 +1,4 @@
-`GET /urls/:id` route
+## `GET /urls/:id` route
 
 * if user is logged in and
   * **owns** the URL for the given ID:
